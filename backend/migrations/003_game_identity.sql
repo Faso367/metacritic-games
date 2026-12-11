@@ -1,0 +1,1 @@
+../src/metacritic_games/infrastructure/sqlite/migrations/003_game_identity.sql

@@ -1,0 +1,35 @@
+{
+  "name": "metacritic-games-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@11.20.0",
+  "engines": {
+    "node": "^22.12.0 || ^24.11.0 || >=26.0.0"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "typecheck": "nuxt typecheck",
+    "build": "nuxt build",
+    "api:generate": "openapi-typescript ../contracts/openapi.json -o app/api/generated/schema.d.ts",
+    "api:check": "openapi-typescript ../contracts/openapi.json -o app/api/generated/schema.d.ts --check"
+  },
+  "dependencies": {
+    "nuxt": "4.7.1",
+    "vue": "3.5.46",
+    "vue-router": "5.5.3"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vue-tsc": "3.3.14",
+    "openapi-typescript": "7.13.0"
+  },
+  "overrides": {
+    "@mapbox/node-pre-gyp": {
+      "tar": "8.1.2"
+    },
+    "readdir-glob": {
+      "minimatch": "11.0.10"
+    }
+  }
+}

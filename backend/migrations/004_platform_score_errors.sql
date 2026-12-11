@@ -1,0 +1,1 @@
+../src/metacritic_games/infrastructure/sqlite/migrations/004_platform_score_errors.sql

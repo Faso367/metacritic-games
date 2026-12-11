@@ -1,0 +1,1 @@
+../src/metacritic_games/infrastructure/sqlite/migrations/002_consecutive_failures.sql
