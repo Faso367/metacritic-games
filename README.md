@@ -4,6 +4,7 @@
 
 - [Каталог игр](https://tapillion.com/)
 - [Статусы обработки и ручной запуск](https://tapillion.com/processing)
+- [Переписка с нейросетью в JSONL](conversation.jsonl)
 - Логин: `admin`
 - Пароль: `exXIitAER6LpzandDuChJTsWRrjbxzbD`
 
